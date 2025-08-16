@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Popup Example</title>
+  <style>
+    #popup {
+      display: none;
+      justify-content: center;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0, 0, 0, 0.5);
+      /* z-index: 999; */
+    }
+
+    .popup-box {
+      width: 200px;
+      height: 150px;
+      color: black;
+      background-color: white;
+      text-align: center;
+      border-radius: 15px;
+      padding: 20px;
+      position: relative;
+       display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .popup-box button {
+      
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    #x {
+     position: absolute;
+      top: 10px;
+      right: 10px;
+      background: none;
+      border: none;
+      font-size: 18px;
+      font-weight: bold;
+      color: black;
+      cursor: pointer;
+    }
+
+    .popup-box p {
+      margin-top: 40px;
+      font-size: 20px;
+    }
+
+    #r {
+      margin-bottom:5vw;
+      margin: 5px;
+      padding: 8px 12px;
+      background-color: cadetblue;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="popup">
+    <div class="popup-box">
+      <button id="x" onclick="closePopup()">X</button>
+      <p>You Won!!!</p>
+      <button id="r" onclick="resetPopup()">Reset</button>
+    </div>
+  </div>
+
+  <script>
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+
+    function resetPopup() {
+      document.getElementById("popup").style.display = "flex";
+    }
+
+    // Show popup after 1 second
+    window.onload = function () {
+      setTimeout(() => {
+        document.getElementById("popup").style.display = "flex";
+      }, 1000);
+    };
+  </script>
+</body>
+</html>
