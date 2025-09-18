@@ -1,0 +1,1 @@
+The Coffee Website is a responsive, visually appealing web application designed to showcase a coffee shop’s offerings, engage visitors with interactive sections, and allow users to get in touch. It is built using HTML, CSS, Bootstrap, and JavaScript for structure, styling, responsiveness, and interactivity.
